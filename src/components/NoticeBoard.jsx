@@ -1,4 +1,4 @@
-import infoImage from '../images/info.jpg';
+import infoImage from '../images/back.jpg';
 
 const NoticeBoard = () => {
   const notices = [

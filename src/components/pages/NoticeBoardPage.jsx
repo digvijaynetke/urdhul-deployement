@@ -1,6 +1,6 @@
 import PageHero from '../PageHero';
 import NoticeBoard from '../NoticeBoard';
-import infoImage from '../../images/info.jpg';
+import infoImage from '../../images/back.jpg';
 
 const NoticeBoardPage = () => {
   return (

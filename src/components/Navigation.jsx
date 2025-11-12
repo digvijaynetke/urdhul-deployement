@@ -8,20 +8,17 @@ const Navigation = ({ onOpenComplaint }) => {
     { label: 'आमच्याबद्दल', link: '#about' },
     { label: 'न्युज/अपडेट्स', link: '#news' },
     { label: 'पुरस्कार / यशोगाथा', link: '#awards' },
-    { label: 'पर्यटन स्थळ', link: '#tourism' },
     { label: 'फोटो गॅलरी', link: '#gallery' },
     {
       label: 'इतर',
       submenu: [
         { label: 'मंदिर', link: '#temple' },
-        { label: 'आरोग्य दवाखाने', link: '#health' },
-        { label: 'शाळा', link: '#school' },
+        { label: 'शैक्षणिक व आरोग्य संस्था', link: '#school' },
         { label: 'शेती', link: '#agriculture' },
         { label: 'सूचना फलक', link: '#notice' },
         { label: 'गावाची माहिती', link: '#village-info' },
         { label: 'पशुवैद्यकीय दवाखाने', link: '#veterinary' },
-        { label: 'बचत गट माहिती', link: '#savings-group' },
-        { label: 'लोकप्रिय योजना', link: '#schemes' },
+      
       ],
     },
     { label: 'संपर्क साधा', link: '#contact' },
@@ -40,9 +37,13 @@ const Navigation = ({ onOpenComplaint }) => {
               <img src={logo} alt="Logo" className="w-8 h-8" />
 
             </div>
-            <div className="text-lg md:text-xl font-bold text-gray-800">
-            उर्धुळ ग्रामपंचायत
-            </div>
+            <div className="text-gray-800 font-bold">
+  <div className="text-2xl md:text-3xl">उर्धुळ ग्रामपंचायत</div>
+  <div className="text-lg md:text-xl">
+    पंचायत समिती चांदवड, तालुका चांदवड, जि. नाशिक
+  </div>
+</div>
+
           </div>
           
           {/* Mobile menu button */}

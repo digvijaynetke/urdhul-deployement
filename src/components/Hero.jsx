@@ -1,4 +1,4 @@
-import gavImage from '../images/gav.jpg';
+import gavImage from '../images/back.jpg';
 import gav1Image from '../images/gav1.jpeg';
 import gav2Image from '../images/gav2.jpeg';
 import gav3Image from '../images/gav3.jpeg';
@@ -64,12 +64,12 @@ const Hero = () => {
         <div className="relative h-full flex flex-col items-center justify-center text-white z-10">
           <div className="container mx-auto px-4 text-center">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 drop-shadow-lg">
-              वडाळीभोई ग्रामपंचायत
+              उर्धुळ ग्रामपंचायत
             </h1>
           </div>
         </div>
 
-        {/* Curved Bottom Edge */}
+        {/* Curved Bottom Edge
         <div className="absolute bottom-0 left-0 right-0 z-20">
           <svg 
             viewBox="0 0 1440 120" 
@@ -83,7 +83,7 @@ const Hero = () => {
               fill="white"
             />
           </svg>
-        </div>
+        </div> */}
       </div>
 
       {/* Achievements Section */}

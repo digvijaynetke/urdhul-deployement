@@ -1,6 +1,6 @@
 import kakaImage from '../images/kaka.jpg';
 import sarpanchImage from '../images/sarpanch.png';
-import gavImage from '../images/gav.jpg'; 
+import gavImage from '../images/dummy.jpg'; 
 import gramadhikariImage from '../images/gramadhikari.png';
 import paniputraImage from '../images/panipurotha_karmachari.png';
 import shipaiImage from '../images/shipaii.png';
@@ -9,28 +9,33 @@ const Leadership = () => {
   const teamMembers = [
     {
       image: gavImage, // Replace with actual image for उपसरपंच
-      name: 'संपूर्ण नाव',
+      name: 'सौ. मीरा दत्तात्रय ठाकरे',
+      contact: '९९२१६१९५३१',
       role: 'उपसरपंच',
       village: 'उर्धूळ'
     },
     {
       image: gramadhikariImage, // Replace with actual image for ग्राम पंचायत अधिकारी
-      name: 'योगेश दादा पापल 7588195225',
+      name: 'योगेश दादा पापल',
+      contact: '7588195225',
       role: 'ग्रामपंचायत अधिकारी',
       village: 'उर्धूळ'
     },
     {
-      image: paniputraImage, // Replace with actual image for सदस्य
+      image: paniputraImage, // Replace with actual image for पाणीपुरवठा कर्मचारी
       name: 'दत्तू कुशाबा खूटे',
+      contact: '७६२०७८३६७६',
       role: 'पाणीपुरवठा कर्मचारी',
       village: 'उर्धूळ'
     },
     {
       image: shipaiImage, // Replace with actual image for सदस्य
-      name: 'सिहरी शिपाई 7666981755',
+      name: 'सिहरी शिपाई',
+      contact: '7666981755',
       role: 'सदस्य',
       village: 'उर्धूळ'
     }
+    
   ];
 
   return (
@@ -119,6 +124,7 @@ const Leadership = () => {
                     <h3 className="text-xl md:text-2xl font-bold text-blue-800 mb-2">
                       {member.name}
                     </h3>
+                    <p className="text-gray-600">{member.contact}</p>
                     <div className="inline-block px-3 py-1 bg-teal-100 rounded-full mb-1">
                       <p className="text-base font-semibold text-teal-800">{member.role}</p>
                     </div>

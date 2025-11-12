@@ -9,7 +9,6 @@ const Footer = () => {
 
   const otherMenu = [
     { label: 'पुरस्कार / यशोगाथा', link: '#awards' },
-    { label: 'पर्यटन स्थळ', link: '#tourism' },
     { label: 'मंदिर', link: '#temple' },
     { label: 'आरोग्य दवाखाने', link: '#health' },
     { label: 'शाळा', link: '#school' },
@@ -74,7 +73,7 @@ const Footer = () => {
                   className="text-gray-300 hover:text-white transition flex items-center gap-2"
                 >
                   <span>📞</span>
-                  <span>+91 8292939470</span>
+                  <span>7588195225</span>
                 </a>
               </li>
               <li>
@@ -83,7 +82,7 @@ const Footer = () => {
                   className="text-gray-300 hover:text-white transition flex items-center gap-2"
                 >
                   <span>✉️</span>
-                  <span>churdhul@gmail.com</span>
+                  <span>XXXXXX@gmail.com</span>
                 </a>
               </li>
               <li className="text-gray-300">
@@ -115,7 +114,7 @@ const Footer = () => {
 
         {/* Copyright */}
         <div className="border-t border-gray-700 pt-8 mt-8 text-center text-gray-400">
-          <p>Copyright © 2025 Vadalibhoi Gram Panchayat. All Rights Reserved</p>
+          <p>Copyright © 2025 Urdhul Gram Panchayat. All Rights Reserved</p>
         </div>
       </div>
     </footer>
